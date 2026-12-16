@@ -7,13 +7,13 @@
   <b>`プ ロ グ ラ マ`</b>
   <samp>
       <br>
-      Hi there! I'm <b>Beatriz</b>
+      Hi there! I'm <b>Beatriz Oliveira</b>
   </samp>
 </div>
 
 <div align="center" width="100%">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=A020F0&width=900&size=22&center=true&lines=I+am+from+Brazil;Junior+Developer+%7C+Dynamics+365+%26+Power+Platform;Learning+C%23+and+.NET+every+day;Open+to+remote+opportunities+worldwide;Be+welcome!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=A020F0&width=900&size=22&center=true&lines=I+am+from+Brazil;Software+Developer+%7C+Dynamics+365+%26+Power+Platform;C%23+%2F+.NET+%7C+SQL+%7C+ETL;Open+to+remote+opportunities+worldwide;Be+welcome!" alt="Typing SVG"/>
 </div>
 
 <br>
@@ -28,11 +28,10 @@
 
 ## 👩‍💻 About me
 
-- 💼 I've been working for almost **2 years** as a junior developer with **Dynamics 365** and **Power Platform**, building **C# / .NET plugins**, writing **SQL** and working on **ETL** processes.
-- 🎓 I'm studying **Systems Analysis and Development** (Análise e Desenvolvimento de Sistemas).
-- 🌱 I'm currently strengthening my foundations in **C#**, **object-oriented programming**, and **programming logic**.
-- 🌍 My goal is to grow as a **.NET developer** and work on **remote international teams**.
-- 🗣️ I'm practicing my English every day, so my code, commits and docs are written in English.
+- 💼 Software developer with almost **2 years** of experience in **Dynamics 365** and **Power Platform**, building **C# / .NET plugins**, writing **SQL** and developing **ETL** processes.
+- 🎓 Graduated in **Systems Analysis and Development**.
+- 🧱 I care about clean code, object-oriented design and well-tested software.
+- 🌍 Based in **São Paulo, Brazil**, and open to **remote opportunities worldwide**.
 
 ## 🛠️ Tech stack
 
@@ -48,21 +47,18 @@
 
 </div>
 
-## 🚀 What I'm working on
+## 🚀 What I'm building
 
 | | |
 |---|---|
-| 💰 **[finance-tracker-csharp](https://github.com/BeatrizOliveira013/finance-tracker-csharp)** | A personal finance tracker built with C# and .NET, growing one commit a day: console app → OOP → collections & LINQ → tests → persistence → ASP.NET Core API. |
+| 💰 **[finance-tracker-csharp](https://github.com/BeatrizOliveira013/finance-tracker-csharp)** | A personal finance tracker in C# / .NET, built incrementally: console app → OOP → collections & LINQ → unit tests → persistence → ASP.NET Core API. |
 
-## 📚 Learning roadmap
+## 🎯 Focus areas
 
-- [x] C# basics: variables, types, console I/O
-- [ ] Control flow, loops and methods
-- [ ] Collections: `List`, `Dictionary`, `HashSet`
-- [ ] Object-oriented programming and SOLID principles
-- [ ] LINQ, exceptions and `async`/`await`
-- [ ] Unit testing with xUnit
-- [ ] ASP.NET Core Web API and dependency injection
+- Object-oriented design and SOLID principles
+- LINQ, collections and `async`/`await`
+- Unit testing with xUnit
+- ASP.NET Core Web API and dependency injection
 
 <br>
 
