@@ -32,6 +32,7 @@
 - 🎓 Graduated in **Systems Analysis and Development**.
 - 🧱 I care about clean code, object-oriented design and well-tested software.
 - 🌍 Based in **São Paulo, Brazil**, and open to **remote opportunities worldwide**.
+- 🤝 Experienced in **Agile** teams, working with **Scrum** (sprints, daily stand-ups, planning and retrospectives).
 
 ## 🛠️ Tech stack
 
@@ -44,6 +45,7 @@
 ![Dynamics 365](https://img.shields.io/badge/Dynamics_365-002050?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Power Platform](https://img.shields.io/badge/Power_Platform-742774?style=for-the-badge&logo=powerapps&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge)
 
 </div>
 
