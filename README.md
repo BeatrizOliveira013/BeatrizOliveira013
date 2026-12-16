@@ -19,7 +19,7 @@
 <br>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/beatriz_♡-black" />
+  <img src="https://img.shields.io/badge/bea_♡-black" />
 </div>
 
 <br>
